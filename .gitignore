@@ -1,0 +1,21 @@
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Dataset files (keep large datasets off GitHub)
+dataset/
+
+# Model files
+*.h5
+*.keras
+*.pkl
+
+# VS Code settings
+.vscode/
