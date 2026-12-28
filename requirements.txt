@@ -1,0 +1,5 @@
+SpeechRecognition>=3.10.0
+PyAudio>=0.2.14
+# Only needed on Python 3.13+ (removed stdlib modules):
+# standard-aifc; python_version >= "3.13"
+# audioop-lts; python_version >= "3.13"
