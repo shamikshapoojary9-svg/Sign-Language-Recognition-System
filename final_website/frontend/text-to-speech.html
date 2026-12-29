@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signify | Text to Speech</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <aside class="sidebar">
+        <h2>Signify.</h2>
+
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="recognition.html">Sign Recognition</a>
+            <a href="text-to-speech.html" class="active">Text to Speech</a>
+            <a href="speech-to-text.html">Speech to Text</a>
+            <a href="history.html">History</a>
+            <a href="index.html">Back to Home</a>
+        </nav>
+    </aside>
+
+    <main class="dashboard-main">
+
+        <header class="dashboard-header">
+            <h1>Text to Speech</h1>
+            <p>Convert your written words into spoken audio.</p>
+        </header>
+
+        <section class="output-card">
+
+            <h2>Enter Your Text</h2>
+
+            <textarea
+                id="textInput"
+                placeholder="Type something you want Signify to speak..."
+                rows="7"></textarea>
+
+            <label for="voiceSelect">Choose Voice</label>
+            <select id="voiceSelect">
+                <option value="">Default Voice</option>
+            </select>
+
+            <div class="tts-controls">
+                <button id="speakBtn">Speak</button>
+                <button id="pauseBtn">Pause</button>
+                <button id="resumeBtn">Resume</button>
+                <button id="stopBtn">Stop</button>
+            </div>
+
+            <p id="audioStatus">Your audio status will appear here.</p>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+<script>
+  const saved = sessionStorage.getItem("signifyRecognizedText");
+  const input = document.getElementById("textInput");
+  if (saved && input) input.value = saved;
+</script>
+</body>
+</html>

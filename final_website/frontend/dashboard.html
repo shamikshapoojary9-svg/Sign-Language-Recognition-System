@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signify | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-body">
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="logo">Sign<span>ify.</span></div>
+
+        <p class="sidebar-label">MAIN MENU</p>
+
+        <a href="dashboard.html" class="side-link active">⌂ Dashboard</a>
+        <a href="#recognition" class="side-link">✋ Sign Recognition</a>
+        <a href="#text-audio" class="side-link">🔊 Text to Speech</a>
+        <a href="#speech-text" class="side-link">🎙 Speech to Text</a>
+        <a href="#history" class="side-link">◷ History</a>
+
+        <div class="sidebar-bottom">
+            <a href="index.html" class="side-link">← Back to Home</a>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <header class="dashboard-header">
+            <div>
+                <p class="dashboard-greeting">WELCOME TO SIGNIFY</p>
+                <h1>Your Dashboard</h1>
+                <p class="dashboard-subtitle">
+                    Your communication workspace, all in one place.
+                </p>
+            </div>
+
+            <div class="profile-circle">S</div>
+        </header>
+
+        <!-- WELCOME CARD -->
+        <section class="welcome-card">
+            <div>
+                <p class="welcome-tag">AI POWERED COMMUNICATION</p>
+                <h2>Communication made easier.</h2>
+                <p>
+                    Explore intelligent tools designed to
+                    bridge communication barriers.
+                </p>
+            </div>
+            <div class="welcome-hand">✋</div>
+        </section>
+
+        <!-- FEATURE SECTION -->
+        <section class="dashboard-section" id="tools">
+            <div class="section-heading">
+                <div>
+                    <p class="section-tag">YOUR WORKSPACE</p>
+                    <h2>Explore Features</h2>
+                </div>
+            </div>
+
+            <div class="dashboard-grid">
+
+                <div class="dashboard-card" id="recognition">
+                    <div class="dashboard-icon">✋</div>
+                    <h3>Sign Language Recognition</h3>
+                    <p>
+                        Recognize hand gestures and
+                        convert them into meaningful text.
+                    </p>
+                    <a href="recognition.html" class="card-link">
+    Open Workspace →
+</a>
+                </div>
+
+                <div class="dashboard-card" id="text-audio">
+                    <div class="dashboard-icon">🔊</div>
+                    <h3>Text to Speech</h3>
+                    <p>
+                        Transform written text into
+                        clear spoken audio.
+                    </p>
+                    <a href="text-to-speech.html" class="card-link">
+    Open Workspace →
+</a>
+                </div>
+
+                <div class="dashboard-card" id="speech-text">
+                    <div class="dashboard-icon">🎙️</div>
+                    <h3>Speech to Text</h3>
+                    <p>
+                        Convert spoken words into
+                        readable text.
+                    </p>
+                    <a href="speech-to-text.html" class="card-link">
+    Open Workspace →
+</a>
+                </div>
+
+                <div class="dashboard-card" id="history">
+                    <div class="dashboard-icon">◷</div>
+                    <h3>Activity History</h3>
+                    <p>
+                        A dedicated space for viewing
+                        previous conversions.
+                    </p>
+                    <a href="history.html" class="card-link">
+    View History →
+</a>
+                </div>
+
+            </div>
+        </section>
+
+        <footer class="dashboard-footer">
+            Signify · Bridging Communication Through Technology
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+<script src="stt.js"></script>
+</body>
+</html>

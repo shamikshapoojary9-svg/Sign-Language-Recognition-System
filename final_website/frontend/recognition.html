@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signify | Sign Recognition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-body">
+
+<div class="dashboard-layout">
+
+    <aside class="sidebar">
+        <div class="logo">Sign<span>ify.</span></div>
+
+        <p class="sidebar-label">MAIN MENU</p>
+
+        <a href="dashboard.html" class="side-link">⌂ Dashboard</a>
+        <a href="recognition.html" class="side-link active">✋ Sign Recognition</a>
+        <a href="text-to-speech.html" class="side-link">🔊 Text to Speech</a>
+        <a href="speech-to-text.html" class="side-link">🎙 Speech to Text</a>
+        <a href="history.html" class="side-link">◷ History</a>
+
+        <div class="sidebar-bottom">
+            <a href="index.html" class="side-link">← Back to Home</a>
+        </div>
+    </aside>
+
+    <main class="dashboard-main">
+
+        <header class="dashboard-header">
+            <div>
+                <p class="dashboard-greeting">SIGNIFY WORKSPACE</p>
+                <h1>Sign Language Recognition</h1>
+                <p class="dashboard-subtitle">
+                    Convert hand gestures into meaningful text.
+                </p>
+            </div>
+        </header>
+
+        <section class="recognition-info">
+            <h2>Gesture Recognition Workspace</h2>
+            <p>
+                Position your hand in front of the camera
+                to begin the recognition process.
+            </p>
+        </section>
+
+        <div class="recognition-layout">
+
+            <section class="camera-card">
+                <div class="workspace-heading">
+                    <h3>Live Camera</h3>
+                    <span class="demo-status">Demo Interface</span>
+                </div>
+
+                <div class="camera-preview">
+                    <img id="cameraFeed"
+                        alt="Live camera feed"
+                        style="width:100%; height:100%;
+                        object-fit:contain;">
+                </div>
+
+                <div class="camera-controls">
+                    <button class="start-btn" onclick="showRecognitionMessage()">
+                        Start Recognition
+                    </button>
+
+                    <button class="stop-btn" onclick="stopRecognition()">
+                        Stop
+                    </button>
+                </div>
+
+                <p id="recognitionStatus" class="recognition-status">
+                    Status: Waiting to connect
+                </p>
+            </section>
+
+            <section class="output-card">
+                <h3>Recognized Text</h3>
+                <p class="output-description">
+                    Your recognized gestures will appear here.
+                </p>
+
+                <div class="recognized-output" id="recognizedText">
+                    <span class="output-placeholder">
+                        Recognized text will appear here...
+                    </span>
+                </div>
+
+                <div class="output-controls">
+    <button onclick="copyRecognitionText()">
+        Copy Text
+    </button>
+
+    <button onclick="clearRecognitionText()">
+        Clear Text
+    </button>
+</div>
+
+                <div class="audio-section">
+                    <h3>Audio Output</h3>
+                    <p>
+                        Convert recognized text into spoken audio.
+                    </p>
+                    <button class="audio-btn" onclick="goToTextToSpeech()">
+                        🔊 Open Text to Speech
+                    </button>
+                </div>
+            </section>
+
+        </div>
+
+        <footer class="dashboard-footer">
+            Signify · Bridging Communication Through Technology
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

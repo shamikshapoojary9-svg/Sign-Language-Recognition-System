@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signify | Speech to Text</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="dashboard-layout">
+
+        <aside class="sidebar">
+            <div class="logo">Sign<span>ify.</span></div>
+
+            <p class="sidebar-label">MAIN MENU</p>
+
+            <a href="dashboard.html" class="side-link">⌂ Dashboard</a>
+            <a href="recognition.html" class="side-link">✋ Sign Recognition</a>
+            <a href="text-to-speech.html" class="side-link">🔊 Text to Speech</a>
+            <a href="speech-to-text.html" class="side-link active">🎙 Speech to Text</a>
+
+            <div class="sidebar-bottom">
+                <a href="index.html" class="side-link">← Back to Home</a>
+            </div>
+        </aside>
+
+        <main class="dashboard-main">
+
+            <header class="dashboard-header">
+                <div>
+                    <p class="dashboard-greeting">SIGNIFY WORKSPACE</p>
+                    <h1>Speech to Text</h1>
+                    <p class="dashboard-subtitle">
+                        Convert your spoken words into readable text.
+                    </p>
+                </div>
+            </header>
+
+            <section class="welcome-card">
+                <div>
+                    <p class="welcome-tag">VOICE RECOGNITION</p>
+                    <h2>Let your voice be heard.</h2>
+                    <p>
+                        Speak naturally and convert your voice
+                        into written words.
+                    </p>
+                </div>
+                <div class="welcome-hand">🎙️</div>
+            </section>
+
+            <section class="dashboard-section">
+                <div class="section-heading">
+                    <div>
+                        <p class="section-tag">VOICE TOOL</p>
+                        <h2>Speech Recognition Workspace</h2>
+                    </div>
+                </div>
+
+                <div class="dashboard-card">
+                    <h3>Voice Input</h3>
+                    <p>Click the button below to begin.</p>
+
+                    <button id="startListening">Start Listening</button>
+
+                    <h3>Recognized Text</h3>
+                    <textarea id="recognizedText"
+                        placeholder="Your spoken words will appear here..."
+                        rows="6"></textarea>
+                </div>
+            </section>
+
+        </main>
+    </div>
+<script src="stt.js"></script>
+</body>
+</html>
